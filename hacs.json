@@ -1,0 +1,9 @@
+{
+  "name": "Стоимость электричества",
+  "render_readme": true,
+  "domains": [
+    "sensor"
+  ],
+  "country": "RU",
+  "homeassistant": "2025.9.0"
+}

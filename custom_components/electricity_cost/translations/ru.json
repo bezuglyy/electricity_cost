@@ -1,0 +1,76 @@
+{
+  "title": "Стоимость электричества",
+  "entity": {
+    "sensor": {
+      "energy_total": {
+        "name": "Энергия всего"
+      },
+      "energy_today_total": {
+        "name": "Энергия сегодня (итого)"
+      },
+      "energy_month_total": {
+        "name": "Энергия месяц (итого)"
+      },
+      "energy_today_day": {
+        "name": "Энергия сегодня (день)"
+      },
+      "energy_today_night": {
+        "name": "Энергия сегодня (ночь)"
+      },
+      "energy_today_peak": {
+        "name": "Энергия сегодня (пик)"
+      },
+      "energy_today_halfpeak": {
+        "name": "Энергия сегодня (полупик)"
+      },
+      "energy_today_night3": {
+        "name": "Энергия сегодня (ночь)"
+      },
+      "energy_month_day": {
+        "name": "Энергия месяц (день)"
+      },
+      "energy_month_night": {
+        "name": "Энергия месяц (ночь)"
+      },
+      "energy_month_peak": {
+        "name": "Энергия месяц (пик)"
+      },
+      "energy_month_halfpeak": {
+        "name": "Энергия месяц (полупик)"
+      },
+      "energy_month_night3": {
+        "name": "Энергия месяц (ночь)"
+      },
+      "cost_today": {
+        "name": "Стоимость сегодня"
+      },
+      "cost_month": {
+        "name": "Стоимость месяц"
+      },
+      "cost_total": {
+        "name": "Стоимость всего"
+      },
+      "debug_delta_kwh": {
+        "name": "Отладка: ΔкВт·ч"
+      }
+    }
+  },
+  "services": {
+    "set_tariffs": {
+      "name": "Установить тарифы (вручную)",
+      "description": "Обновить тарифы в Options (без предустановок)."
+    },
+    "reload_options": {
+      "name": "Перечитать настройки",
+      "description": "Принудительно перечитать Options без перезапуска."
+    },
+    "reset_today": {
+      "name": "Сбросить сутки",
+      "description": "Сбросить суточные накопления."
+    },
+    "reset_month": {
+      "name": "Сбросить месяц",
+      "description": "Сбросить месячные накопления и обнулить диапазоны."
+    }
+  }
+}

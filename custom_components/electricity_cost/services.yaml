@@ -1,0 +1,34 @@
+set_tariffs:
+  name: Установить тарифы (вручную)
+  description: Обновить тарифы через Options. Передавай поля, которые нужно изменить (ключи совпадают с options).
+  fields:
+    t1_day: { name: "Т1 день", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t1_night: { name: "Т1 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t2_day: { name: "Т2 день", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t2_night: { name: "Т2 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t3_day: { name: "Т3 день", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t3_night: { name: "Т3 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+
+    t1_peak: { name: "Т1 пик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t1_halfpeak: { name: "Т1 полупик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t1_night_3: { name: "Т1 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+
+    t2_peak: { name: "Т2 пик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t2_halfpeak: { name: "Т2 полупик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t2_night_3: { name: "Т2 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+
+    t3_peak: { name: "Т3 пик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t3_halfpeak: { name: "Т3 полупик", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+    t3_night_3: { name: "Т3 ночь", required: false, selector: { number: { min: 0, max: 100, step: 0.01, mode: box } } }
+
+reload_options:
+  name: Перечитать настройки
+  description: Принудительно перечитать Options без перезапуска
+
+reset_today:
+  name: Сбросить сутки
+  description: Сбросить суточные накопления энергии/стоимости
+
+reset_month:
+  name: Сбросить месяц
+  description: Сбросить месячные накопления энергии/стоимости и обнулить расчёт диапазонов (0-1200/1200-6000/>6000)

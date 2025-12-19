@@ -1,0 +1,14 @@
+{
+  "domain": "electricity_cost",
+  "name": "Стоимость электричества",
+  "version": "2025.12.18",
+  "documentation": "https://github.com/bezuglyy/electricity_cost",
+  "issue_tracker": "https://github.com/bezuglyy/electricity_cost/issues",
+  "requirements": [],
+  "codeowners": [
+    "@bezuglyy"
+  ],
+  "config_flow": true,
+  "iot_class": "calculated",
+  "icon": "mdi:flash"
+}
