@@ -1,9 +1,6 @@
 {
   "name": "Стоимость электричества",
+  "content_in_root": false,
   "render_readme": true,
-  "domains": [
-    "sensor"
-  ],
-  "country": "RU",
-  "homeassistant": "2025.9.0"
+  "homeassistant": "2025.1.0"
 }
